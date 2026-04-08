@@ -23,7 +23,7 @@ View our **slide deck** to learn more!
       Kamal
     </td>
     <td align="center">
-      <img src="YOUR_IMAGE_URL" width="100" height="100" style="border-radius:50%"><br>
+      <img src="https://media.licdn.com/dms/image/v2/D5603AQFQemGbPTJW5w/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1723056712125?e=1777507200&v=beta&t=RXZbGXjenaw9sUcFukPNewIyf3UlnNepKCAjrk7rb-A" width="100" height="100" style="border-radius:50%"><br>
       Kenna
     </td>
     <td align="center">
@@ -43,6 +43,7 @@ View our **slide deck** to learn more!
 | Agam | AI/ML, Deep Learning, Product Thinking, Full-stack app development (ReactJs + Node)| Organized, perspicuous when explaining, willing to dip toes into many fields| Model training, working closely with inference pipelines | System Design, sprint estimation |
 | Marcus | Distributed systems, cloud infrastructure (AWS/GCP), DevOps, real-time streaming pipelines | Pragmatic, calm under pressure, strong communicator | Audio ML internals, contributing to model training, frontend work | Perfectionism on infrastructure details; UX/visual design instincts |
 | Barry | Cloud computing, Data parsing & transformation, API gateway management, security | Frank, tactical, flexible, team player | Data privacy, security compliance | Ux design, front end|
+| Kenna | AI, electrical engineering, hardware-software systems | Analytical, collaborative, strong communicator | Research, AI applications, technical problem-solving | Scalable systems, cloud/infrastructure |
 
 ## Team communication
 * Our team communicates over Slack; we use the `#team-12-internal;` channel ourselves and the `#team-12` channel to interface with our TA
