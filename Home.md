@@ -11,7 +11,7 @@ View our **slide deck** to learn more!
 <table>
   <tr>
     <td align="center">
-      <img src="https://drive.google.com/ucexport=view&id=1nMicYEXo1WLQTcFmI947G0UKpWeTTBML" width="100" height="100" style="border-radius:50%"><br>
+      <img src="https://lh3.googleusercontent.com/d/10CfjTN3oKZENQpaYbgd6bcx2EuEdkeOs" width="100" height="100" style="border-radius:50%"><br>
       Henok
     </td>
     <td align="center">
