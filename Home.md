@@ -15,7 +15,7 @@ View our **slide deck** to learn more!
       Henok
     </td>
     <td align="center">
-      <img src="YOUR_IMAGE_URL" width="100" height="100" style="border-radius:50%"><br>
+      <img src="https://media.licdn.com/dms/image/v2/D4E03AQE29nKQTF2XWg/profile-displayphoto-scale_400_400/B4EZwgPDpqKUAg-/0/1770067344506?e=1777507200&v=beta&t=BudruAGDkZP_mWgJwkSJt8y7yHE5N5oZxpcdYjjdioY" width="100" height="100" style="border-radius:50%"><br>
       Agam
     </td>
     <td align="center">
@@ -40,7 +40,7 @@ View our **slide deck** to learn more!
 | --- | --- | --- | --- | --- |
 | Henok | Hardware/software systems, embedded signal processing, PCB design, full-stack (React + Node), EE fundamentals | Detail-oriented, historically grounded, quietly persistent | ML model deployment, product needfinding, audio DSP | Scope creep on research questions; backend scalability under pressure |
 | Kamal | AI/ML, computer vision, systems programming (OS, compilers), optimization & statistics, full-stack/product prototyping | Highly analytical, intellectually curious across domains, first-principles thinker | Building end-to-end projects, low-level systems depth, hardware/EE integration | Code documentation, tendency to over-engineer early versions |
-| Priya | UX/UI design, Figma prototyping, user research, needfinding, frontend (React + Tailwind) | Empathetic, organized, always advocates for the end user | ML interpretation, working closely with inference pipelines, system design | Backend architecture, debugging low-level audio bugs, sprint estimation |
+| Agam | AI/ML, Deep Learning, Product Thinking, Full-stack app development (ReactJs + Node)| Organized, perspicuous when explaining, willing to dip toes into many fields| Model training, working closely with inference pipelines | System Design, sprint estimation |
 | Marcus | Distributed systems, cloud infrastructure (AWS/GCP), DevOps, real-time streaming pipelines | Pragmatic, calm under pressure, strong communicator | Audio ML internals, contributing to model training, frontend work | Perfectionism on infrastructure details; UX/visual design instincts |
 
 ## Team communication
