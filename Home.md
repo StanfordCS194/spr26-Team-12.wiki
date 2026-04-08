@@ -19,7 +19,7 @@ View our **slide deck** to learn more!
       Agam
     </td>
     <td align="center">
-      <img src="YOUR_IMAGE_URL" width="100" height="100" style="border-radius:50%"><br>
+      <img src="https://media.licdn.com/dms/image/v2/D4E03AQEYo61Z1rtwZQ/profile-displayphoto-shrink_400_400/B4EZsz_lZMHoAg-/0/1766103866508?e=1777507200&v=beta&t=K39GrTK30Rk-IbJ_b8yrJmKf6YUxnTJPEvgFH08X2Q8" width="100" height="100" style="border-radius:50%"><br>
       Kamal
     </td>
     <td align="center">
@@ -39,7 +39,7 @@ View our **slide deck** to learn more!
 | Member | Skills | Personal traits | Desired growth | Weaknesses |
 | --- | --- | --- | --- | --- |
 | Henok | Hardware/software systems, embedded signal processing, PCB design, full-stack (React + Node), EE fundamentals | Detail-oriented, historically grounded, quietly persistent | ML model deployment, product needfinding, audio DSP | Scope creep on research questions; backend scalability under pressure |
-| Jordan | Machine learning, audio feature extraction (MFCCs, spectrograms), PyTorch, model evaluation | Curious, data-driven, good at unblocking teammates | Full-stack integration, API design, presenting to non-technical audiences | Frontend development, working with raw audio pipelines end-to-end |
+| Kamal | AI/ML, computer vision, systems programming (OS, compilers), optimization & statistics, full-stack/product prototyping | Highly analytical, intellectually curious across domains, first-principles thinker | Building end-to-end projects, low-level systems depth, hardware/EE integration | Code documentation, tendency to over-engineer early versions |
 | Priya | UX/UI design, Figma prototyping, user research, needfinding, frontend (React + Tailwind) | Empathetic, organized, always advocates for the end user | ML interpretation, working closely with inference pipelines, system design | Backend architecture, debugging low-level audio bugs, sprint estimation |
 | Marcus | Distributed systems, cloud infrastructure (AWS/GCP), DevOps, real-time streaming pipelines | Pragmatic, calm under pressure, strong communicator | Audio ML internals, contributing to model training, frontend work | Perfectionism on infrastructure details; UX/visual design instincts |
 
