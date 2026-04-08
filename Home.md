@@ -20,7 +20,7 @@ View our **slide deck** to learn more!
     </td>
     <td align="center">
       <img src="YOUR_IMAGE_URL" width="100" height="100" style="border-radius:50%"><br>
-      Keissa
+      Kamal
     </td>
     <td align="center">
       <img src="YOUR_IMAGE_URL" width="100" height="100" style="border-radius:50%"><br>
