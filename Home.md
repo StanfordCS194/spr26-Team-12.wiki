@@ -27,7 +27,7 @@ View our **slide deck** to learn more!
       Kenna
     </td>
     <td align="center">
-      <img src="https://drive.google.com/file/d/1v0Bt8vK56hcORanRPAVo2zlCRoXmUKon/view?usp=sharing" width="100" height="100" style="border-radius:50%"><br>
+      <img src="https://media.licdn.com/dms/image/v2/D4D03AQGWi8PwiEjd5A/profile-displayphoto-shrink_800_800/B4DZacuSsHGcAc-/0/1746386103897?e=1777507200&v=beta&t=MF8B3a9APzaLyL0F3f2rYjZL49XBgbVS_y6SnkoCwe4" width="100" height="100" style="border-radius:50%"><br>
       Barry
     </td>
   </tr>
