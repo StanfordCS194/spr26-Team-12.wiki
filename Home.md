@@ -42,6 +42,7 @@ View our **slide deck** to learn more!
 | Kamal | AI/ML, computer vision, systems programming (OS, compilers), optimization & statistics, full-stack/product prototyping | Highly analytical, intellectually curious across domains, first-principles thinker | Building end-to-end projects, low-level systems depth, hardware/EE integration | Code documentation, tendency to over-engineer early versions |
 | Agam | AI/ML, Deep Learning, Product Thinking, Full-stack app development (ReactJs + Node)| Organized, perspicuous when explaining, willing to dip toes into many fields| Model training, working closely with inference pipelines | System Design, sprint estimation |
 | Marcus | Distributed systems, cloud infrastructure (AWS/GCP), DevOps, real-time streaming pipelines | Pragmatic, calm under pressure, strong communicator | Audio ML internals, contributing to model training, frontend work | Perfectionism on infrastructure details; UX/visual design instincts |
+| Barry | Cloud Computing, Data Parsing & Transformation, API Gateway Management, Security | Frank, Tactical, Flexible, Team Player | Data Privacy, Security Compliance | Ux design|
 
 ## Team communication
 * Our team communicates over Slack; we use the `#team-12-internal;` channel ourselves and the `#team-12` channel to interface with our TA
