@@ -27,7 +27,7 @@ View our **slide deck** to learn more!
       Kenna
     </td>
     <td align="center">
-      <img src="YOUR_IMAGE_URL" width="100" height="100" style="border-radius:50%"><br>
+      <img src="https://drive.google.com/file/d/1v0Bt8vK56hcORanRPAVo2zlCRoXmUKon/view?usp=sharing" width="100" height="100" style="border-radius:50%"><br>
       Barry
     </td>
   </tr>
