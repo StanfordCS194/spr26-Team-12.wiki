@@ -24,7 +24,7 @@ View our **slide deck** to learn more!
     </td>
     <td align="center">
       <img src="YOUR_IMAGE_URL" width="100" height="100" style="border-radius:50%"><br>
-      Knabi
+      Kenna
     </td>
     <td align="center">
       <img src="YOUR_IMAGE_URL" width="100" height="100" style="border-radius:50%"><br>
@@ -53,3 +53,6 @@ View our **slide deck** to learn more!
    * keissa
    * knabi
    * barrymig
+
+## 📖 Wiki
+Full project documentation, team info, and weekly updates live on our **[GitHub Wiki](../../wiki)**.
