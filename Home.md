@@ -4,8 +4,6 @@ We're so excited to have you join the team! ❤️ Check out **Developer Environ
 ## Project synopsis
 We're building **EchoSentry**, an AI-generated voice detection platform designed to identify synthetic or cloned speech in audio recordings. Our focus is on real-time inference, interpretable confidence scoring, and a clean developer API — all to help journalists, platforms, and everyday users determine whether a voice is human or machine-generated.
 
-View our **slide deck** to learn more!
-
 ## Our team
 
 <table>
