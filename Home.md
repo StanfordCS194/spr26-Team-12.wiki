@@ -53,4 +53,9 @@ We're building **EchoSentry**, an AI-generated voice detection platform designed
    * barrymig
 
 ## 📖 Wiki
-Full project documentation, team info, and weekly updates live on our **[GitHub Wiki](../../wiki)**.
+
+| Page | Description |
+|------|-------------|
+| [OKRs and KPIs](OKRs-and-KPIs) | Objectives, Key Results, and Key Performance Indicators — updated weekly |
+| [Customer Discovery Summary](Customer-Discovery-Summary) | User research and needfinding findings |
+| [PRD](PRD-Google-Drive-Link) | Product Requirements Document (Google Drive link) |
