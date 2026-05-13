@@ -12,7 +12,7 @@
 
 ---
 
-## 3. Tester Instructions
+## 1. Tester Instructions
 
 > "Go to the Veritas web app. Your task is to fact-check a fitness video you'd actually watch. You can paste a YouTube link directly, or paste text from a transcript we've provided. Work through the flow at your own pace and think out loud when something surprises or confuses you. Plan on about 5–8 minutes, but take as long as you need.
 >
@@ -22,7 +22,7 @@
 
 ---
 
-## 4. Observed Tasks & What We're Watching For
+## 2. Observed Tasks & What We're Watching For
 
 ### Task 1 — Input a video
 | Action | Signal to watch for |
@@ -70,7 +70,7 @@
 
 ---
 
-## 5. Key Hypotheses Being Tested
+## 3. Key Hypotheses Being Tested
 
 | # | Hypothesis | Pass condition |
 |---|---|---|
@@ -83,7 +83,7 @@
 
 ---
 
-## 6. Post-Session Debrief (2–3 minutes)
+## 4. Post-Session Debrief (2–3 minutes)
 
 Ask these questions verbally after the tester has finished exploring:
 
@@ -98,7 +98,7 @@ Ask these questions verbally after the tester has finished exploring:
 
 ---
 
-## 7. Known Weaknesses to Watch Specifically
+## 5. Known Weaknesses to Watch Specifically
 
 - **Non-determinism:** The same video checked twice may produce slightly different claims or verdicts. If a tester notices this, log their reaction carefully.
 - **Verdict conclusiveness:** "Mixed" verdicts may feel unhelpful to users who want a clear answer. Note any frustration with hedged results.
