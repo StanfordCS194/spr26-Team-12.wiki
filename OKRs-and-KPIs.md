@@ -5,7 +5,7 @@
 | **Product** | Veritas — Your Fitness Bro Fact Checker |
 | **Last Updated** | May 15, 2026 |
 | **Status** | Active — updated weekly |
-| **Revision** | v2 — incorporates Demo 2 user feedback (Ji Qi) |
+| **Revision** | v2 — incorporates Demo 2 user feedback |
 
 ---
 
