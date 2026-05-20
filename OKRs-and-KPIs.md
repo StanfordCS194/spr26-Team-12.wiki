@@ -85,5 +85,6 @@ Detecting misinformation only matters if users can read the result, follow the e
 |------|------|-----------|-----------|-------|
 | 1 | May 5, 2026 | See KR scores in v1 | See KR scores in v1 | Rewritten for fitness bro fact-checker pivot. Initial baseline established. |
 | 2 | May 15, 2026 | See KR scores above | See KR scores above | Demo 2 with Ji Qi. First real external-user signal. Added KR4 to both objectives, two new KPIs (verdict-category correctness, source-relevance). First real data points: 75% extraction precision, 87.5% conclusive verdicts, credibility scores validated as accurate by external user. Surfaced taxonomy issue (`Mixed` vs `Contradicted` on obesity claim) and surface preference (Chrome extension over web app). |
+| 3 | May 22, 2026 | See KR scores above | We’re tightening what we extract (precision/recall on claims), when we call a verdict conclusive (agreement‑gated), and whether retrieval actually supports that verdict (Recall@tier‑style evals)—so the leaderboard and demos rest on measurable quality, not vibes. |
 
 *Update this table every week before your SGM.*
