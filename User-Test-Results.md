@@ -1,6 +1,8 @@
 ---                                                                                        
-  Demo 2 — User Test Results                   
-                                                                                             
+  Demo 2 — User Test Results
+  
+  Link to the results: https://docs.google.com/document/d/12UiPezr3qlSXJ-kbeTTRmSNoSKEy1FecsAGk0BGLqUg/edit?usp=sharing  
+                                                                                        
   Three user tests were conducted during Demo 2. Feedback spanned verdict accuracy, extension
    reliability, pipeline speed, and report UX.                                               
                                                                                              
@@ -80,5 +82,4 @@
   │ Low-confidence warnings need more prominence         │ Tayo                │
   ├──────────────────────────────────────────────────────┼─────────────────────┤             
   │ Timestamped claim extraction for video               │ Tayo                │
-  └──────────────────────────────────────────────────────┴─────────────────────┘             
-                                                            
+  └──────────────────────────────────────────────────────┴─────────────────────┘          
