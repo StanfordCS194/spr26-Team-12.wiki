@@ -56,7 +56,7 @@ We're building **Veritas** — a fitness bro fact checker. Users upload or paste
 
 | Page | Description |
 |------|-------------|
-| [Demo Video] (https://www.youtube.com/watch?v=W_BCrGKc9Io)|
+| [Demo Video] (https://www.youtube.com/watch?v=W_BCrGKc9Io)| Demo Video for our Project|
 | [OKRs and KPIs](OKRs-and-KPIs) | Objectives, Key Results, and Key Performance Indicators — updated weekly |
 | [Customer Discovery Summary](Customer-Discovery-Summary) | User research and needfinding findings |
 | [PRD](PRD-Google-Drive-Link) | Product Requirements Document (Google Drive link) |
