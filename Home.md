@@ -17,7 +17,7 @@ We're building **Veritas** — a fitness bro fact checker. Users upload or paste
       Agam
     </td>
     <td align="center">
-      <img src="https://media.licdn.com/dms/image/v2/D4E03AQEYo61Z1rtwZQ/profile-displayphoto-shrink_400_400/B4EZsz_lZMHoAg-/0/1766103866508?e=1777507200&v=beta&t=K39GrTK30Rk-IbJ_b8yrJmKf6YUxnTJPEvgFH08X2Q8" width="100" height="100" style="border-radius:50%"><br>
+      <img src="https://media.licdn.com/dms/image/v2/D4E03AQE29nKQTF2XWg/profile-displayphoto-crop_800_800/B4EZwgPDpqKUAI-/0/1770067344416?e=1782950400&v=beta&t=3d2r6T6Fzo2nlZfTcGZeDNRAGVdIvRLcSBLADa4KrkM" width="100" height="100" style="border-radius:50%"><br>
       Kamal
     </td>
     <td align="center">
