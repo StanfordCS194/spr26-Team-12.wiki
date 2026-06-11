@@ -9,15 +9,15 @@ We're building **Veritas** — a fitness bro fact checker. Users upload or paste
 <table>
   <tr>
     <td align="center">
-      <img src="https://media.licdn.com/dms/image/v2/D5603AQF1Ltl9O_MLyg/profile-displayphoto-shrink_800_800/B56ZTs_7xYHEAc-/0/1739142970733?e=1777507200&v=beta&t=6DKAzdM7OKByDBgSFHHU4cNOpkMG2Fn1oJiUXq3LvR8" width="100" height="100" style="border-radius:50%"><br>
+      <img src="https://media.licdn.com/dms/image/v2/D5603AQHhqP-9CDdTlA/profile-displayphoto-crop_800_800/B56Z6FL.JHKMAM-/0/1780350971206?e=1782950400&v=beta&t=R_vFZoXsE6jsYrItzkgeenr34wb2t2F9Ij0mk9b4cRY" width="100" height="100" style="border-radius:50%"><br>
       Henok
     </td>
     <td align="center">
-      <img src="https://media.licdn.com/dms/image/v2/D4E03AQE29nKQTF2XWg/profile-displayphoto-scale_400_400/B4EZwgPDpqKUAg-/0/1770067344506?e=1777507200&v=beta&t=BudruAGDkZP_mWgJwkSJt8y7yHE5N5oZxpcdYjjdioY" width="100" height="100" style="border-radius:50%"><br>
+      <img src="https://media.licdn.com/dms/image/v2/D4E03AQE29nKQTF2XWg/profile-displayphoto-crop_800_800/B4EZwgPDpqKUAI-/0/1770067344416?e=1782950400&v=beta&t=3d2r6T6Fzo2nlZfTcGZeDNRAGVdIvRLcSBLADa4KrkM" width="100" height="100" style="border-radius:50%"><br>
       Agam
     </td>
     <td align="center">
-      <img src="https://media.licdn.com/dms/image/v2/D4E03AQE29nKQTF2XWg/profile-displayphoto-crop_800_800/B4EZwgPDpqKUAI-/0/1770067344416?e=1782950400&v=beta&t=3d2r6T6Fzo2nlZfTcGZeDNRAGVdIvRLcSBLADa4KrkM" width="100" height="100" style="border-radius:50%"><br>
+      <img src="https://media.licdn.com/dms/image/v2/D4E03AQEYo61Z1rtwZQ/profile-displayphoto-shrink_800_800/B4EZsz_lZMHoAc-/0/1766103866508?e=1782950400&v=beta&t=5Mfr-tE7xicvOqnKPNwoC9mZMraiDJtS6vbI3CarRpA" width="100" height="100" style="border-radius:50%"><br>
       Kamal
     </td>
     <td align="center">
