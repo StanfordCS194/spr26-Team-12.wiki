@@ -21,11 +21,11 @@ We're building **Veritas** — a fitness bro fact checker. Users upload or paste
       Kamal
     </td>
     <td align="center">
-      <img src="https://media.licdn.com/dms/image/v2/D5603AQFQemGbPTJW5w/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1723056712125?e=1777507200&v=beta&t=RXZbGXjenaw9sUcFukPNewIyf3UlnNepKCAjrk7rb-A" width="100" height="100" style="border-radius:50%"><br>
+      <img src="https://media.licdn.com/dms/image/v2/D5603AQFQemGbPTJW5w/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1723056712125?e=1782950400&v=beta&t=uu4lEUTi5JVppfa8MANPHSzdUHRn7ZZT-K0TvWg1Z1M" width="100" height="100" style="border-radius:50%"><br>
       Kenna
     </td>
     <td align="center">
-      <img src="https://media.licdn.com/dms/image/v2/D4D03AQGWi8PwiEjd5A/profile-displayphoto-shrink_800_800/B4DZacuSsHGcAc-/0/1746386103897?e=1777507200&v=beta&t=MF8B3a9APzaLyL0F3f2rYjZL49XBgbVS_y6SnkoCwe4" width="100" height="100" style="border-radius:50%"><br>
+      <img src="https://media.licdn.com/dms/image/v2/D4D03AQGWi8PwiEjd5A/profile-displayphoto-shrink_400_400/B4DZacuSsHGcAg-/0/1746386103897?e=1782950400&v=beta&t=5S6d_UX10uZTH2PPj7XfxzS-kbFZnkC6gQxBsKJV-v0" width="100" height="100" style="border-radius:50%"><br>
       Barry
     </td>
   </tr>
